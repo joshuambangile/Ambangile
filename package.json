@@ -1,0 +1,10 @@
+{
+  "name": "ambangile-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start:api": "npm start --prefix backend",
+    "preview": "npm run preview --prefix frontend"
+  }
+}
